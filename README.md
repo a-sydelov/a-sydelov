@@ -1,16 +1,20 @@
-## Hi there 👋
+# Andrey Sydelov
 
-<!--
-**a-sydelov/a-sydelov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Staff Data Platform Engineer working across modern data platforms, governance, observability, and AI/ML enablement.
 
-Here are some ideas to get you started:
+I design and build cloud-native data and ML foundations end to end. This includes platform architecture, warehouse and lakehouse systems, batch and streaming pipelines, data quality, monitoring, metric ownership, and access controls.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work sits at the intersection of trusted data systems and the enablement layer for AI/ML use cases. It also includes model-ready datasets, RAG workflows, and operational foundations around inference and deployment control.
+
+## Focus areas
+
+- data platforms: streaming, governance, observability
+- warehouse and lakehouse architecture
+- real-time and CDC pipelines
+- data quality, lineage, and metric ownership
+- AI/ML enablement: model-ready data, RAG, MLflow foundations
+- service architecture around inference, rollout control, and operational visibility
+
+## Links
+
+- [sydelov.com](https://sydelov.com)
